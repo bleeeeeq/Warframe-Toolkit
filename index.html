@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Warframe Toolkit</title>
+  <meta name="description" content="Free Warframe tools: weekly tracker, Steel Path Honors, Circuit calendar, Riven stat ranges and an inventory manager. No account needed.">
+  <meta name="theme-color" content="#0A0E15">
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;500;600;700&family=Barlow:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#/">Warframe <span>Toolkit</span></a>
+  <div class="topbar-actions">
+    <label class="inline-sel"><span data-i18n="app.language">Language</span>
+      <select id="sel-lang"></select></label>
+    <label class="inline-sel"><span data-i18n="app.timezone">Timezone</span>
+      <select id="sel-tz"></select></label>
+    <button class="btn ghost" id="btn-import" type="button" data-i18n="app.import">Import</button>
+    <button class="btn" id="btn-export" type="button" data-i18n="app.export">Export</button>
+  </div>
+</header>
+
+<main class="container">
+  <div id="banner" hidden></div>
+  <div id="app"></div>
+  <footer class="site-foot">
+    <a id="ver-link" class="btn ghost small" href="#/changelog"></a>
+    <div class="foot-actions">
+      <a id="lnk-feedback" class="btn ghost foot-main" target="_blank" rel="noopener noreferrer" data-i18n="footer.feedback">Submit Feedback</a>
+      <a id="lnk-twitch" class="btn ghost foot-twitch" target="_blank" rel="noopener noreferrer" data-i18n="footer.twitch">Become a Twitch Follower</a>
+    </div>
+    <button type="button" class="linklike" id="btn-ai" data-i18n="footer.ai">AI Disclaimer</button>
+    <p class="muted small footer-note" data-i18n="app.disclaimer"></p>
+  </footer>
+</main>
+
+<dialog id="dlg-export">
+  <form method="dialog">
+    <h2 data-i18n="export.title">Export your data</h2>
+    <p class="muted" id="exp-msg"></p>
+    <textarea id="exp-code" readonly rows="6" data-i18n-aria="export.code_label" spellcheck="false"></textarea>
+    <div class="row dlg-actions">
+      <button type="button" class="btn" id="exp-copy" data-i18n="export.copy">Copy code</button>
+      <button type="button" class="btn ghost" id="exp-download" data-i18n="export.download">Download .txt</button>
+      <button class="btn ghost" value="close" data-i18n="common.close">Close</button>
+    </div>
+  </form>
+</dialog>
+
+<dialog id="dlg-import">
+  <form method="dialog">
+    <h2 data-i18n="import.title">Import your data</h2>
+    <p class="muted" data-i18n="import.help"></p>
+    <textarea id="imp-code" rows="6" data-i18n-aria="import.code_label" placeholder="WFI1z...." spellcheck="false"></textarea>
+    <div class="row">
+      <label class="file-label"><span data-i18n="import.file">Or choose a .txt file</span>
+        <input id="imp-file" type="file" accept=".txt,text/plain"></label>
+    </div>
+    <p class="muted" id="imp-msg" role="status"></p>
+    <div class="row dlg-actions">
+      <button type="button" class="btn" id="imp-go" data-i18n="import.go">Import</button>
+      <button type="button" class="btn ghost danger" id="imp-wipe" data-i18n="import.wipe">Erase my data</button>
+      <button class="btn ghost" value="close" data-i18n="common.close">Close</button>
+    </div>
+  </form>
+</dialog>
+
+<dialog id="dlg-ai">
+  <form method="dialog">
+    <h2 data-i18n="ai.title">AI Disclaimer</h2>
+    <div class="ai-text">
+      <p data-i18n="ai.p1"></p>
+      <p data-i18n="ai.p2"></p>
+      <p data-i18n="ai.p3"></p>
+      <p data-i18n="ai.p4"></p>
+      <p data-i18n="ai.p5"></p>
+    </div>
+    <div class="row dlg-actions">
+      <button class="btn ghost" value="close" data-i18n="common.close">Close</button>
+    </div>
+  </form>
+</dialog>
+
+<noscript><p class="container alert">This site needs JavaScript to work.</p></noscript>
+<script type="module" src="assets/js/main.js"></script>
+</body>
+</html>
