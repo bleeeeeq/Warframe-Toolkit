@@ -1,0 +1,971 @@
+{
+ "_help": "Gerado por scripts/build_acquisition.py. Nao edite a mao: use data/acquisition.json (tem prioridade).",
+ "items": {
+  "Acceltra": [
+   "Enemy Drop: Demolisher Boiler (50%)",
+   "Enemy Drop: Demolisher Thrasher (50%)",
+   "Enemy Drop: Demolisher Charger (50%)",
+   "Enemy Drop: Demolisher Juggernaut (33.33%)"
+  ],
+  "Aegrit": [
+   "Syndicate: Kahl's Garrison, 30 standing"
+  ],
+  "Aeolak": [
+   "Zariman: Level 110 - 115 Zariman Bounty, Rotation C, Final stage (12.99%)",
+   "Mission Reward: Zariman, Everview Arc, Rotation C (8.33%)",
+   "Mission Reward: Zariman, Tuvul Commons, Rotation C (8.33%)",
+   "Mission Reward: Zariman, Everview Arc, Rotation B (4.6%)",
+   "Mission Reward: Zariman, Tuvul Commons, Rotation B (4.6%)"
+  ],
+  "Afentis": [
+   "Syndicate: Kahl's Garrison, 60 standing"
+  ],
+  "Akarius": [
+   "Enemy Drop: Demolisher Boiler (50%)",
+   "Enemy Drop: Demolisher Thrasher (50%)",
+   "Enemy Drop: Demolisher Charger (50%)",
+   "Enemy Drop: Demolisher Juggernaut (33.33%)"
+  ],
+  "Akbronco": [
+   "Mission Reward: Duviri, Endless: Tier 6 (1.03%)"
+  ],
+  "Alternox": [
+   "Zariman: Level 70 - 75 Zariman Bounty, Rotation C, Final stage (7.94%)"
+  ],
+  "Amanata": [
+   "Mission Reward: Earth, Saya's Visions (4.09%)"
+  ],
+  "Ambassador": [
+   "Enemy Drop: Aurax Atloc Raknoid (33.33%)",
+   "Enemy Drop: Narmer Raknoid (33.33%)",
+   "Mission Reward: Veil Proxima, Lu-Yan, Rotation C (16.67%)",
+   "Mission Reward: Venus, Luckless Expanse, Rotation C (12.5%)",
+   "Mission Reward: Neptune, Enkidu Ice Drifts, Rotation C (8.33%)"
+  ],
+  "Ankyros": [
+   "Mission Reward: Duviri, Endless: Tier 6 (1.03%)"
+  ],
+  "Anspatha Brace": [
+   "Syndicate: The Quills, 2,500 standing"
+  ],
+  "Arbucep": [
+   "Mission Reward: Nokko: Critter Liberation Rewards (10%)",
+   "Mission Reward: Nokko: Corporate Restructuring Rewards (10%)",
+   "Mission Reward: Nokko: Weed The Gardens Rewards (10%)",
+   "Mission Reward: Nokko: Critter Liberation Rewards (Steel Path) (10%)",
+   "Mission Reward: Nokko: Corporate Restructuring (Steel Path) (10%)"
+  ],
+  "Arum Spinosa": [
+   "Syndicate: NecraLoid, 8,000 standing",
+   "Cambion Drift: Level 40 - 50 Arcana Isolation Vault, Rotation A, Stage 1 (12.5%)",
+   "Cambion Drift: Level 40 - 50 Arcana Isolation Vault, Rotation B, Stage 1 (12.5%)",
+   "Cambion Drift: Level 40 - 50 Arcana Isolation Vault, Rotation C, Stage 1 (12.5%)",
+   "Cambion Drift: Level 40 - 50 Arcana Isolation Vault, Rotation A, Stage 2, Stage 3 of 4, and Stage 3 of 5 (7.81%)"
+  ],
+  "Ash": [
+   "Mission Reward: Venus, Luckless Expanse, Rotation A (13.33%)",
+   "Mission Reward: Venus, Falling Glory, Rotation A (13.33%)",
+   "Mission Reward: Pluto, Obol Crossing, Rotation A (13.33%)",
+   "Mission Reward: Pluto, Fenton's Field, Rotation A (13.33%)",
+   "Mission Reward: Neptune, Arva Vector, Rotation A (12.5%)"
+  ],
+  "Athodai": [
+   "Mission Reward: Venus, Bifrost Echo (Caches), Rotation B (6.45%)",
+   "Mission Reward: Venus, Beacon Shield Ring (Caches), Rotation B (6.45%)",
+   "Mission Reward: Venus, Orvin-Haarc (Caches), Rotation B (6.45%)",
+   "Mission Reward: Venus, Vesper Strait (Caches), Rotation B (6.45%)",
+   "Mission Reward: Venus, Luckless Expanse (Caches), Rotation B (6.45%)"
+  ],
+  "Atlas": [
+   "Syndicate: Cephalon Simaris, 50,000 standing",
+   "Mission Reward: Rotation C (38.72%)"
+  ],
+  "Azima": [
+   "Syndicate: Cephalon Simaris, 100,000 standing"
+  ],
+  "Azothane": [
+   "Syndicate: Cephalon Simaris, 100,000 standing"
+  ],
+  "Ballistica": [
+   "Mission Reward: Duviri, Endless: Tier 6 (1.03%)"
+  ],
+  "Baruuk": [
+   "Syndicate: Vox Solaris, 5,000 standing"
+  ],
+  "Boar": [
+   "Enemy Drop: Drekar Trooper (100%)",
+   "Mission Reward: Duviri, Endless: Tier 6 (1.03%)"
+  ],
+  "Boltor": [
+   "Mission Reward: Duviri, Endless: Tier 6 (1.03%)"
+  ],
+  "Bonewidow": [
+   "Syndicate: NecraLoid, 3,500 standing",
+   "Syndicate: NecraLoid, 10,000 standing"
+  ],
+  "Brakk": [
+   "Enemy Drop: Vem Tabook (50%)"
+  ],
+  "Braton Vandal": [
+   "Mission Reward: Sanctuary, Elite Sanctuary Onslaught, Rotation B (3.16%)",
+   "Mission Reward: Sanctuary, Elite Sanctuary Onslaught, Rotation C (3.16%)",
+   "Mission Reward: Sanctuary, Elite Sanctuary Onslaught, Rotation A (2.51%)"
+  ],
+  "Broken Scepter": [
+   "Syndicate: Cephalon Simaris, 100,000 standing"
+  ],
+  "Broken War": [
+   "Enemy Drop: Shadow Stalker (11.73%)",
+   "Enemy Drop: Protector Stalker (11.73%)"
+  ],
+  "Bronco": [
+   "Mission Reward: Duviri, Endless: Tier 6 (1.03%)"
+  ],
+  "Burston": [
+   "Mission Reward: Duviri, Endless: Tier 6 (1.03%)"
+  ],
+  "Caliban": [
+   "Cetus Bounty: Level 50 - 70 Cetus Bounty, Rotation A, Stage 2, Stage 3 of 4, and Stage 3 of 5 (8.11%)",
+   "Cetus Bounty: Level 50 - 70 Cetus Bounty, Rotation B, Stage 2, Stage 3 of 4, and Stage 3 of 5 (8.11%)",
+   "Cetus Bounty: Level 50 - 70 Cetus Bounty, Rotation C, Stage 2, Stage 3 of 4, and Stage 3 of 5 (8.11%)",
+   "Orb Vallis Bounty: Level 50 - 70 Orb Vallis Bounty, Rotation A, Stage 2, Stage 3 of 4, and Stage 3 of 5 (8.11%)",
+   "Orb Vallis Bounty: Level 50 - 70 Orb Vallis Bounty, Rotation B, Stage 2, Stage 3 of 4, and Stage 3 of 5 (8.11%)"
+  ],
+  "Cantare": [
+   "Mission Reward: Uranus, Brutus (4.63%)"
+  ],
+  "Cantic Prism": [
+   "Syndicate: Vox Solaris, 3,000 standing"
+  ],
+  "Carmine Penta": [
+   "Mission Reward: Pluto, Khufu Envoy (Caches), Rotation B (6.06%)",
+   "Mission Reward: Pluto, Seven Sirens (Caches), Rotation B (6.06%)",
+   "Mission Reward: Pluto, Obol Crossing (Caches), Rotation B (6.06%)",
+   "Mission Reward: Pluto, Fenton's Field (Caches), Rotation B (6.06%)",
+   "Mission Reward: Pluto, Profit Margin (Caches), Rotation B (6.06%)"
+  ],
+  "Cedo": [
+   "Syndicate: Entrati, 5,000 standing",
+   "Mission Reward: Rotation B (11.11%)"
+  ],
+  "Certus Brace": [
+   "Syndicate: Vox Solaris, 3,000 standing"
+  ],
+  "Chroma": [
+   "Syndicate: Cephalon Simaris, 50,000 standing",
+   "Syndicate: Cephalon Simaris, 25,000 standing"
+  ],
+  "Citrine": [
+   "Mission Reward: Mars, Tyana Pass, Rotation C (8.62%)"
+  ],
+  "Clapkra Brace": [
+   "Syndicate: The Quills, 1,000 standing"
+  ],
+  "Cortege": [
+   "Syndicate: NecraLoid, 4,000 standing",
+   "Syndicate: NecraLoid, 8,000 standing"
+  ],
+  "Corufell": [
+   "Mission Reward: Mars, Tyana Pass, Rotation A (10%)"
+  ],
+  "Cronus": [
+   "Enemy Drop: Captain Vor (100%)",
+   "Enemy Drop: Janus Captain Vor (100%)",
+   "Mission Reward: Duviri, Endless: Tier 6 (1.03%)"
+  ],
+  "Cryotra": [
+   "Syndicate: Solaris United, 10,000 standing"
+  ],
+  "Cyte-09": [
+   "The Hex: Level 75 - 80 WF1999 Bounty, Rotation C, Final stage (13.33%)",
+   "The Hex: Level 55 - 60 WF1999 Bounty, Rotation C, Final stage (12.2%)",
+   "The Hex: Level 65 - 70 WF1999 Bounty, Rotation C, Final stage (11.63%)"
+  ],
+  "Dante": [
+   "Mission Reward: Deimos, Armatus, Rotation C (6.82%)"
+  ],
+  "Despair": [
+   "Enemy Drop: Hunhow (11.73%)",
+   "Enemy Drop: Stalker (11.73%)",
+   "Enemy Drop: Shadow Stalker (11.73%)",
+   "Enemy Drop: Protector Stalker (11.73%)"
+  ],
+  "Detron": [
+   "Enemy Drop: Zanuka Hunter (17.65%)"
+  ],
+  "Dissic Scaffold": [
+   "Syndicate: Vox Solaris, 3,000 standing"
+  ],
+  "Dread": [
+   "Enemy Drop: Hunhow (64.8%)",
+   "Enemy Drop: Stalker (64.8%)",
+   "Enemy Drop: Shadow Stalker (41.33%)",
+   "Enemy Drop: Protector Stalker (41.33%)"
+  ],
+  "Dual Skana": [
+   "Mission Reward: Duviri, Endless: Tier 6 (1.03%)"
+  ],
+  "Dual Zoren": [
+   "Mission Reward: Duviri, Endless: Tier 6 (1.03%)"
+  ],
+  "Edun": [
+   "Syndicate: Cephalon Simaris, 100,000 standing"
+  ],
+  "Ember": [
+   "Mission Reward: Saturn, Tethys (38.72%)"
+  ],
+  "Enkaus": [
+   "Mission Reward: Venus, Vesper Relay (Extra), Rotation A (6%)",
+   "Mission Reward: Venus, Vesper Relay, Rotation A (5%)"
+  ],
+  "Epitaph": [
+   "Mission Reward: Void Storm (Earth) (10%)",
+   "Mission Reward: Void Storm (Venus) (10%)",
+   "Mission Reward: Void Storm (Saturn) (9.52%)"
+  ],
+  "Equinox": [
+   "Mission Reward: Uranus, Titania, Rotation A (25.81%)",
+   "Mission Reward: Uranus, Titania, Rotation B (25.81%)"
+  ],
+  "Ether Daggers": [
+   "Syndicate: Cephalon Simaris, 100,000 standing",
+   "Syndicate: Operational Supply, 3,000 standing"
+  ],
+  "Evensong": [
+   "Mission Reward: Uranus, Brutus (4.63%)"
+  ],
+  "Exard Scaffold": [
+   "Syndicate: Vox Solaris, 3,000 standing"
+  ],
+  "Excalibur": [
+   "Syndicate: Conclave, 60,000 standing",
+   "Mission Reward: Mars, War (38.72%)"
+  ],
+  "Fang": [
+   "Mission Reward: Duviri, Endless: Tier 6 (1.03%)"
+  ],
+  "Felarx": [
+   "Syndicate: The Holdfasts, 8,000 standing"
+  ],
+  "Follie": [
+   "Mission Reward: Venus, Vesper Relay (Extra), Rotation A (6%)",
+   "Mission Reward: Venus, Vesper Relay, Rotation A (5%)"
+  ],
+  "Fragor": [
+   "Mission Reward: Duviri, Endless: Tier 6 (1.03%)"
+  ],
+  "Frost": [
+   "Mission Reward: Ceres, Exta (Extra) (38.72%)"
+  ],
+  "Furax Wraith": [
+   "Cetus Bounty: Level 40 - 60 Cetus Bounty, Rotation C, Final Stage (8.16%)",
+   "Cetus Bounty: Level 100 - 100 Cetus Bounty, Rotation C, Final Stage (8.16%)",
+   "Cetus Bounty: Level 40 - 60 Cetus Bounty, Rotation C, Stage 4 of 5 (5.41%)",
+   "Cetus Bounty: Level 100 - 100 Cetus Bounty, Rotation C, Stage 4 of 5 (5.41%)"
+  ],
+  "Furis": [
+   "Mission Reward: Duviri, Endless: Tier 6 (1.03%)"
+  ],
+  "Gammacor": [
+   "Mission Reward: Duviri, Endless: Tier 6 (1.03%)"
+  ],
+  "Gara": [
+   "Syndicate: Cephalon Simaris, 50,000 standing",
+   "Cetus Bounty: Level 5 - 15 Cetus Bounty, Rotation A, Final Stage (30.56%)",
+   "Cetus Bounty: Level 5 - 15 Cetus Bounty, Rotation B, Final Stage (30.56%)",
+   "Cetus Bounty: Level 5 - 15 Cetus Bounty, Rotation C, Final Stage (30.56%)",
+   "Cetus Bounty: Level 20 - 40 Cetus Bounty, Rotation C, Final Stage (26.09%)"
+  ],
+  "Garuda": [
+   "Syndicate: Cephalon Simaris, 50,000 standing",
+   "Orb Vallis Bounty: Level 5 - 15 Orb Vallis Bounty, Rotation A, Final Stage (27.6%)",
+   "Orb Vallis Bounty: Level 5 - 15 Orb Vallis Bounty, Rotation B, Final Stage (27.6%)",
+   "Orb Vallis Bounty: Level 5 - 15 Orb Vallis Bounty, Rotation C, Final Stage (27.6%)",
+   "Orb Vallis Bounty: Level 10 - 30 Orb Vallis Bounty, Rotation A, Final Stage (22.5%)"
+  ],
+  "Gauss": [
+   "Mission Reward: Sedna, Kappa, Rotation C (7.12%)"
+  ],
+  "Ghoulsaw": [
+   "Syndicate: Operational Supply, 4,000 standing"
+  ],
+  "Gorgon": [
+   "Enemy Drop: Heavy Gunner (100%)",
+   "Enemy Drop: Arid Heavy Gunner (100%)",
+   "Enemy Drop: Frontier Heavy Gunner (100%)",
+   "Enemy Drop: Corrupted Warden (100%)",
+   "Enemy Drop: Grineer Warden (100%)"
+  ],
+  "Gorgon Wraith": [
+   "Mission Reward: Razorback (18.97%)"
+  ],
+  "Gram": [
+   "Mission Reward: Duviri, Endless: Tier 6 (1.03%)"
+  ],
+  "Granmu Prism": [
+   "Syndicate: The Quills, 2,000 standing"
+  ],
+  "Gyre": [
+   "Zariman: Level 60 - 65 Zariman Bounty, Rotation C, Final stage (13.56%)",
+   "Zariman: Level 50 - 55 Zariman Bounty, Rotation C, Final stage (13.04%)",
+   "Zariman: Level 90 - 95 Zariman Bounty, Rotation C, Final stage (12.99%)",
+   "Zariman: Level 110 - 115 Zariman Bounty, Rotation C, Final stage (12.99%)",
+   "Zariman: Level 70 - 75 Zariman Bounty, Rotation C, Final stage (11.9%)"
+  ],
+  "Harmony": [
+   "Mission Reward: Uranus, Brutus (4.63%)"
+  ],
+  "Harrow": [
+   "Enemy Drop: Void Fissure Corrupted Enemy (100%)",
+   "Syndicate: Cephalon Simaris, 50,000 standing",
+   "Mission Reward: Kuva Fortress, Pago, Rotation A (16.67%)",
+   "Mission Reward: Saturn, Caracol, Rotation C (15%)",
+   "Mission Reward: Phobos, Memphis, Rotation C (15%)"
+  ],
+  "Hate": [
+   "Enemy Drop: Hunhow (11.73%)",
+   "Enemy Drop: Stalker (11.73%)",
+   "Enemy Drop: Shadow Stalker (11.73%)",
+   "Enemy Drop: Protector Stalker (11.73%)"
+  ],
+  "Heliocor": [
+   "Syndicate: Cephalon Simaris, 75,000 standing"
+  ],
+  "Helminth": [
+   "Syndicate: Entrati, 15,000 standing",
+   "Syndicate: Entrati, 30,000 standing"
+  ],
+  "Helstrum": [
+   "Syndicate: Solaris United, 10,000 standing"
+  ],
+  "Hespar": [
+   "Zariman: Level 90 - 95 Zariman Bounty, Rotation C, Final stage (12.99%)",
+   "Mission Reward: Zariman, Tuvul Commons, Rotation C (8.33%)",
+   "Mission Reward: Zariman, Oro Works, Rotation C (8.33%)",
+   "Mission Reward: Zariman, Tuvul Commons, Rotation B (4.6%)",
+   "Mission Reward: Zariman, Oro Works, Rotation B (4.6%)"
+  ],
+  "Higasa": [
+   "Mission Reward: Earth, Saya's Visions (4.09%)"
+  ],
+  "Hikou": [
+   "Mission Reward: Duviri, Endless: Tier 6 (1.03%)"
+  ],
+  "Hildryn": [
+   "Syndicate: Vox Solaris, 5,000 standing",
+   "Enemy Drop: Exploiter Orb (38.72%)"
+  ],
+  "Hind": [
+   "Mission Reward: Duviri, Endless: Tier 6 (1.03%)"
+  ],
+  "Hydroid": [
+   "Mission Reward: Earth, Oro (38.72%)",
+   "Mission Reward: Rotation C (38.72%)"
+  ],
+  "Ignis Wraith": [
+   "Mission Reward: Veil Proxima, Flexa (Caches), Rotation B (8.7%)",
+   "Mission Reward: Veil Proxima, H-2 Cloud (Caches), Rotation B (8.7%)",
+   "Mission Reward: Veil Proxima, R-9 Cloud (Caches), Rotation B (8.7%)",
+   "Mission Reward: Veil Proxima, Nsu Grid (Caches), Rotation B (8.7%)"
+  ],
+  "Imperator": [
+   "Syndicate: Cephalon Simaris, 100,000 standing"
+  ],
+  "Imperator Vandal": [
+   "Mission Reward: Fomorian Sabotage (10%)"
+  ],
+  "Inaros": [
+   "Syndicate: Cephalon Simaris, 50,000 standing",
+   "Syndicate: Cephalon Simaris, 25,000 standing"
+  ],
+  "Innodem": [
+   "Syndicate: The Holdfasts, 5,500 standing"
+  ],
+  "Ivara": [
+   "Mission Reward: Venus, Orvin-Haarc, Rotation C (36%)",
+   "Mission Reward: Neptune, Brom Cluster, Rotation C (36%)",
+   "Mission Reward: Pluto, Peregrine Axis, Rotation C (36%)",
+   "Mission Reward: Mercury, Suisei, Rotation C (22.56%)",
+   "Mission Reward: Venus, Vesper, Rotation C (22.56%)"
+  ],
+  "Jade": [
+   "Mission Reward: Uranus, Brutus (4.63%)"
+  ],
+  "Juttni Brace": [
+   "Syndicate: The Quills, 1,500 standing"
+  ],
+  "Karak": [
+   "Mission Reward: Duviri, Endless: Tier 6 (1.03%)"
+  ],
+  "Keratinos": [
+   "Syndicate: Entrati, 1,000 standing",
+   "Syndicate: Entrati, 500 standing"
+  ],
+  "Kestrel": [
+   "Mission Reward: Duviri, Endless: Tier 6 (1.03%)"
+  ],
+  "Khora": [
+   "Mission Reward: Sanctuary, Sanctuary Onslaught, Rotation C (9.09%)",
+   "Mission Reward: Sanctuary, Sanctuary Onslaught, Rotation A (7.14%)",
+   "Mission Reward: Sanctuary, Sanctuary Onslaught, Rotation B (7.14%)"
+  ],
+  "Klamora Prism": [
+   "Syndicate: Vox Solaris, 3,000 standing"
+  ],
+  "Klebrik Scaffold": [
+   "Syndicate: The Quills, 2,000 standing"
+  ],
+  "Kogake": [
+   "Mission Reward: Duviri, Endless: Tier 6 (1.03%)"
+  ],
+  "Kompressa": [
+   "Syndicate: Ventkids, 25,000 standing"
+  ],
+  "Korrudo": [
+   "Enemy Drop: Tusk Thumper Doma (100%)",
+   "Enemy Drop: Tusk Thumper Bull (100%)",
+   "Enemy Drop: Narmer Thumper Doma (100%)",
+   "Enemy Drop: Narmer Thumper Bull (100%)"
+  ],
+  "Korumm": [
+   "Cetus Bounty: Level 50 - 70 Cetus Bounty, Rotation C, Final Stage (7.5%)",
+   "Orb Vallis Bounty: Level 50 - 70 Orb Vallis Bounty, Rotation C, Final Stage (7.5%)",
+   "Cetus Bounty: Level 50 - 70 Cetus Bounty, Rotation C, Stage 4 of 5 (5.45%)",
+   "Orb Vallis Bounty: Level 50 - 70 Orb Vallis Bounty, Rotation C, Stage 4 of 5 (5.45%)"
+  ],
+  "Koumei": [
+   "Mission Reward: Earth, Saya's Visions (4.09%)"
+  ],
+  "Kraken": [
+   "Mission Reward: Duviri, Endless: Tier 6 (1.03%)"
+  ],
+  "Kunai": [
+   "Mission Reward: Duviri, Endless: Tier 6 (1.03%)"
+  ],
+  "Laetum": [
+   "Syndicate: The Holdfasts, 3,000 standing"
+  ],
+  "Lambeo Moa": [
+   "Syndicate: Solaris United, 1,000 standing"
+  ],
+  "Lato Vandal": [
+   "Mission Reward: Sanctuary, Elite Sanctuary Onslaught, Rotation B (3.16%)",
+   "Mission Reward: Sanctuary, Elite Sanctuary Onslaught, Rotation C (3.16%)",
+   "Mission Reward: Sanctuary, Elite Sanctuary Onslaught, Rotation A (2.51%)"
+  ],
+  "Latron": [
+   "Mission Reward: Duviri, Endless: Tier 6 (1.03%)"
+  ],
+  "Lavos": [
+   "Syndicate: Entrati, 5,000 standing",
+   "Mission Reward: Rotation A (22.22%)",
+   "Mission Reward: Rotation C (5.77%)"
+  ],
+  "Lega Prism": [
+   "Syndicate: Vox Solaris, 3,000 standing"
+  ],
+  "Limbo": [
+   "Syndicate: Cephalon Simaris, 25,000 standing"
+  ],
+  "Lohrin Brace": [
+   "Syndicate: The Quills, 2,000 standing"
+  ],
+  "Loki": [
+   "Mission Reward: Neptune, Psamathe (38.72%)"
+  ],
+  "Machete": [
+   "Syndicate: Cephalon Simaris, 100,000 standing"
+  ],
+  "Mag": [
+   "Syndicate: Conclave, 60,000 standing",
+   "Mission Reward: Phobos, Iliad (38.72%)"
+  ],
+  "Magistar": [
+   "Mission Reward: Duviri, Endless: Tier 6 (1.03%)"
+  ],
+  "Mandonel": [
+   "Entrati Lab: Level 95 - 100 Entrati Lab Bounty, Rotation C, Final stage (4.39%)",
+   "Entrati Lab: Level 55 - 60 Entrati Lab Bounty, Rotation C, Final stage (4.35%)",
+   "Entrati Lab: Level 115 - 120 Entrati Lab Bounty, Rotation C, Final stage (4.2%)",
+   "Entrati Lab: Level 75 - 80 Entrati Lab Bounty, Rotation C, Final stage (4.13%)",
+   "Entrati Lab: Level 65 - 70 Entrati Lab Bounty, Rotation C, Final stage (3.39%)"
+  ],
+  "Mesa": [
+   "Mission Reward: Rotation C (38.72%)"
+  ],
+  "Mirage": [
+   "Syndicate: Cephalon Simaris, 25,000 standing"
+  ],
+  "Miter": [
+   "Mission Reward: Ceres, Exta (16.67%)"
+  ],
+  "Morgha": [
+   "Syndicate: NecraLoid, 4,000 standing",
+   "Syndicate: NecraLoid, 8,000 standing"
+  ],
+  "Narin": [
+   "Mission Reward: Zariman, Halako Perimeter (8.89%)",
+   "Mission Reward: Zariman, The Greenway (8.89%)",
+   "Mission Reward: Zariman, Everview Arc, Rotation C (8.33%)",
+   "Mission Reward: Zariman, Tuvul Commons, Rotation C (8.33%)",
+   "Mission Reward: Zariman, Oro Works, Rotation C (8.33%)"
+  ],
+  "Nataruk": [
+   "Syndicate: Cephalon Simaris, 100,000 standing"
+  ],
+  "Nautilus": [
+   "Mission Reward: Neptune, Arva Vector (Caches), Rotation B (6.06%)",
+   "Mission Reward: Neptune, Nu-Gua Mines (Caches), Rotation B (6.06%)",
+   "Mission Reward: Neptune, Enkidu Ice Drifts (Caches), Rotation B (6.06%)",
+   "Mission Reward: Neptune, Mammon's Prospect (Caches), Rotation B (6.06%)",
+   "Mission Reward: Neptune, Sovereign Grasp (Caches), Rotation B (6.06%)"
+  ],
+  "Nekros": [
+   "Mission Reward: Deimos, Magnacidium (33.33%)",
+   "Mission Reward: Rotation C (33.33%)"
+  ],
+  "Nepheri": [
+   "Cetus Bounty: Level 50 - 70 Cetus Bounty, Rotation B, Final Stage (7.5%)",
+   "Orb Vallis Bounty: Level 50 - 70 Orb Vallis Bounty, Rotation B, Final Stage (7.5%)",
+   "Cetus Bounty: Level 50 - 70 Cetus Bounty, Rotation B, Stage 4 of 5 (5.45%)",
+   "Orb Vallis Bounty: Level 50 - 70 Orb Vallis Bounty, Rotation B, Stage 4 of 5 (5.45%)"
+  ],
+  "Nidus": [
+   "Syndicate: Cephalon Simaris, 50,000 standing",
+   "Mission Reward: Eris, Oestrus, Rotation C (14.29%)",
+   "Mission Reward: Eris, Oestrus, Rotation A (7.69%)",
+   "Mission Reward: Eris, Oestrus, Rotation B (7.14%)"
+  ],
+  "Nokko": [
+   "Mission Reward: Nokko: Critter Liberation Rewards (10%)",
+   "Mission Reward: Nokko: Corporate Restructuring Rewards (10%)",
+   "Mission Reward: Nokko: Weed The Gardens Rewards (10%)",
+   "Mission Reward: Nokko: Critter Liberation Rewards (Steel Path) (10%)",
+   "Mission Reward: Nokko: Corporate Restructuring (Steel Path) (10%)"
+  ],
+  "Nova": [
+   "Mission Reward: Europa, Naamah (38.72%)"
+  ],
+  "Nychus Moa": [
+   "Syndicate: Solaris United, 3,000 standing"
+  ],
+  "Nyx": [
+   "Mission Reward: Phorid Assassination (38.72%)"
+  ],
+  "Oberon": [
+   "Mission Reward: Earth, Sover Strait (Caches) (10%)",
+   "Mission Reward: Earth, Iota Temple (Caches) (10%)",
+   "Mission Reward: Earth, Ogal Cluster (Caches) (10%)",
+   "Mission Reward: Earth, Korm's Belt (Caches) (10%)",
+   "Mission Reward: Earth, Bendar Cluster (Caches) (10%)"
+  ],
+  "Octavia": [
+   "Enemy Drop: Orokin Storage Container (100%)",
+   "Syndicate: Cephalon Simaris, 50,000 standing",
+   "Mission Reward: Deimos, Terrorem, Rotation C (22.56%)",
+   "Mission Reward: Lua, Plato (Caches), Rotation A (22.56%)"
+  ],
+  "Odonata": [
+   "Syndicate: Cephalon Simaris, 100,000 standing",
+   "Syndicate: Cephalon Simaris, 50,000 standing"
+  ],
+  "Oloro Moa": [
+   "Syndicate: Solaris United, 2,000 standing"
+  ],
+  "Onos": [
+   "Mission Reward: Deimos, Armatus, Rotation B (5%)"
+  ],
+  "Oraxia": [
+   "Mission Reward: Duviri Murmur Invasion Rewards (7.69%)",
+   "Mission Reward: Duviri Murmur Invasion Rewards (Steel Path) (7.69%)"
+  ],
+  "Orthos": [
+   "Mission Reward: Duviri, Endless: Tier 6 (1.03%)"
+  ],
+  "Orvius": [
+   "Syndicate: Cephalon Simaris, 100,000 standing"
+  ],
+  "Oxylus": [
+   "Syndicate: Solaris United, 20,000 standing"
+  ],
+  "Para Moa": [
+   "Syndicate: Solaris United, 500 standing"
+  ],
+  "Pathocyst": [
+   "Enemy Drop: Zealoid Prelate (33.33%)"
+  ],
+  "Pencha Scaffold": [
+   "Syndicate: The Quills, 1,000 standing"
+  ],
+  "Pennant": [
+   "Enemy Drop: Kuva Lich Agor Rok (50%)",
+   "Enemy Drop: Pyr Captain (48.71%)",
+   "Enemy Drop: Glacik Commander (48.71%)",
+   "Enemy Drop: Lektro Commander (48.71%)",
+   "Enemy Drop: Blite Captain (48.71%)"
+  ],
+  "Perigale": [
+   "Mission Reward: Lua, Circulus, Rotation A (11.28%)",
+   "Mission Reward: Lua, Yuvarium, Rotation A (7.52%)"
+  ],
+  "Phahd Scaffold": [
+   "Syndicate: The Quills, 2,500 standing"
+  ],
+  "Phenmor": [
+   "Syndicate: The Holdfasts, 6,000 standing"
+  ],
+  "Plaga Brace": [
+   "Syndicate: Vox Solaris, 3,000 standing"
+  ],
+  "Praedos": [
+   "Syndicate: The Holdfasts, 9,000 standing"
+  ],
+  "Pride": [
+   "Mission Reward: Uranus, The Kuva Wytch (14.29%)"
+  ],
+  "Propa Scaffold": [
+   "Syndicate: Vox Solaris, 3,000 standing"
+  ],
+  "Protea": [
+   "Syndicate: Cephalon Simaris, 50,000 standing",
+   "Mission Reward: Granum Void (11.11%)",
+   "Mission Reward: Extended Granum Void (11.11%)",
+   "Mission Reward: Nightmare Granum Void (11.11%)"
+  ],
+  "Qorvex": [
+   "Entrati Lab: Level 65 - 70 Entrati Lab Bounty, Rotation C, Final stage (13.56%)",
+   "Entrati Lab: Level 55 - 60 Entrati Lab Bounty, Rotation C, Final stage (13.04%)",
+   "Entrati Lab: Level 75 - 80 Entrati Lab Bounty, Rotation C, Final stage (12.4%)"
+  ],
+  "Quartakk": [
+   "Enemy Drop: Ghoul Auger Alpha (100%)",
+   "Cetus Bounty: Level 40 - 50 Ghoul Bounty, Rotation A, Stage 2, Stage 3 of 4, and Stage 3 of 5 (4.85%)",
+   "Cetus Bounty: Level 40 - 50 Ghoul Bounty, Rotation A, Final Stage (4.72%)",
+   "Cetus Bounty: Level 40 - 50 Ghoul Bounty, Rotation A, Stage 4 of 5 (3.57%)"
+  ],
+  "Quassus": [
+   "Cambion Drift: Level 40 - 60 Cambion Drift Bounty, Rotation A, Final Stage (43.48%)",
+   "Cambion Drift: Level 100 - 100 Cambion Drift Bounty, Rotation A, Final Stage (43.48%)",
+   "Cambion Drift: Level 40 - 60 Cambion Drift Bounty, Rotation A, Stage 4 of 5 (22.22%)",
+   "Cambion Drift: Level 100 - 100 Cambion Drift Bounty, Rotation A, Stage 4 of 5 (22.22%)"
+  ],
+  "Quellor": [
+   "Enemy Drop: Kuva Lich Agor Rok (50%)",
+   "Enemy Drop: Pyr Captain (48.71%)",
+   "Enemy Drop: Glacik Commander (48.71%)",
+   "Enemy Drop: Lektro Commander (48.71%)",
+   "Enemy Drop: Blite Captain (48.71%)"
+  ],
+  "Rahn Prism": [
+   "Syndicate: The Quills, 2,500 standing"
+  ],
+  "Rakta Ballistica": [
+   "Syndicate: Red Veil, 100,000 standing"
+  ],
+  "Rakta Cernos": [
+   "Syndicate: Red Veil, 125,000 standing"
+  ],
+  "Rakta Dark Dagger": [
+   "Syndicate: Red Veil, 125,000 standing"
+  ],
+  "Raplak Prism": [
+   "Syndicate: The Quills, 1,000 standing"
+  ],
+  "Reconifex": [
+   "Mission Reward: Höllvania, Hell-Scrub: Scaldra, Rotation C (5.41%)",
+   "Mission Reward: Höllvania, Hell-Scrub: Techrot, Rotation C (5.41%)",
+   "The Hex: Level 95 - 100 WF1999 Bounty, Rotation C, Final stage (3.92%)",
+   "Mission Reward: Höllvania, Hell-Scrub: Scaldra, Rotation B (2.18%)",
+   "Mission Reward: Höllvania, Hell-Scrub: Techrot, Rotation B (2.18%)"
+  ],
+  "Revenant": [
+   "Syndicate: Cephalon Simaris, 50,000 standing",
+   "Cetus Bounty: Level 20 - 40 Cetus Bounty, Rotation B, Final Stage (26.47%)",
+   "Cetus Bounty: Level 20 - 40 Cetus Bounty, Rotation A, Final Stage (24.62%)",
+   "Cetus Bounty: Level 20 - 40 Cetus Bounty, Rotation C, Final Stage (23.19%)",
+   "Cetus Bounty: Level 30 - 50 Cetus Bounty, Rotation C, Final Stage (22.22%)"
+  ],
+  "Rhino": [
+   "Mission Reward: Venus, Fossa (38.72%)"
+  ],
+  "Riot-848": [
+   "Mission Reward: Höllvania, Solstice Square, Rotation C (4.23%)",
+   "Mission Reward: Höllvania, Solstice Square, Rotation B (1.98%)",
+   "Mission Reward: Höllvania, Solstice Square, Rotation A (0.97%)"
+  ],
+  "Rumblejack": [
+   "Syndicate: Cephalon Simaris, 100,000 standing"
+  ],
+  "Ruvox": [
+   "Mission Reward: Deimos, Armatus, Rotation B (5%)"
+  ],
+  "Sampotes": [
+   "Syndicate: Cephalon Simaris, 100,000 standing"
+  ],
+  "Sancti Castanas": [
+   "Syndicate: New Loka, 100,000 standing"
+  ],
+  "Sancti Magistar": [
+   "Syndicate: New Loka, 125,000 standing"
+  ],
+  "Sancti Tigris": [
+   "Syndicate: New Loka, 125,000 standing"
+  ],
+  "Sarofang": [
+   "Mission Reward: Lua, Circulus, Rotation A (11.28%)",
+   "Mission Reward: Lua, Yuvarium, Rotation A (7.52%)"
+  ],
+  "Saryn": [
+   "Mission Reward: Sedna, Merrow (38.72%)"
+  ],
+  "Scindo": [
+   "Mission Reward: Duviri, Endless: Tier 6 (1.03%)"
+  ],
+  "Scyotid": [
+   "Mission Reward: Duviri Murmur Invasion Rewards (7.69%)",
+   "Mission Reward: Duviri Murmur Invasion Rewards (Steel Path) (7.69%)"
+  ],
+  "Secura Dual Cestra": [
+   "Syndicate: The Perrin Sequence, 100,000 standing"
+  ],
+  "Secura Lecta": [
+   "Syndicate: The Perrin Sequence, 125,000 standing"
+  ],
+  "Secura Penta": [
+   "Syndicate: The Perrin Sequence, 125,000 standing"
+  ],
+  "Seer": [
+   "Mission Reward: Mercury, Tolstoj (38.72%)"
+  ],
+  "Sepulcrum": [
+   "Syndicate: Entrati, 4,000 standing",
+   "Syndicate: Entrati, 2,000 standing"
+  ],
+  "Sevagoth": [
+   "Syndicate: Cephalon Simaris, 50,000 standing",
+   "Mission Reward: Void Storm (Pluto) (10%)",
+   "Mission Reward: Void Storm (Veil Proxima) (9.76%)",
+   "Mission Reward: Void Storm (Neptune) (9.52%)"
+  ],
+  "Shedu": [
+   "Syndicate: Cephalon Simaris, 100,000 standing"
+  ],
+  "Shraksun Scaffold": [
+   "Syndicate: The Quills, 1,500 standing"
+  ],
+  "Shwaak Prism": [
+   "Syndicate: The Quills, 1,500 standing"
+  ],
+  "Sigma & Octantis": [
+   "Syndicate: Cephalon Simaris, 100,000 standing"
+  ],
+  "Simulor": [
+   "Syndicate: Cephalon Simaris, 75,000 standing"
+  ],
+  "Sirius & Orion": [
+   "Mission Reward: Uranus, The Kuva Wytch (14.29%)",
+   "Mission Reward: Uranus, Scoria's Angel (14.29%)"
+  ],
+  "Sirocco": [
+   "Syndicate: Cephalon Simaris, 100,000 standing"
+  ],
+  "Slaytra": [
+   "Syndicate: Kahl's Garrison, 30 standing"
+  ],
+  "Snipetron": [
+   "Syndicate: Operational Supply, 3,000 standing"
+  ],
+  "Sonicor": [
+   "Mission Reward: Duviri, Endless: Tier 6 (1.03%)"
+  ],
+  "Spectra Vandal": [
+   "Mission Reward: Veil Proxima, Flexa (Caches), Rotation B (8.7%)",
+   "Mission Reward: Veil Proxima, H-2 Cloud (Caches), Rotation B (8.7%)",
+   "Mission Reward: Veil Proxima, R-9 Cloud (Caches), Rotation B (8.7%)",
+   "Mission Reward: Veil Proxima, Nsu Grid (Caches), Rotation B (8.7%)"
+  ],
+  "Spinnerex": [
+   "Mission Reward: Duviri Murmur Invasion Rewards (7.69%)",
+   "Mission Reward: Duviri Murmur Invasion Rewards (Steel Path) (7.69%)"
+  ],
+  "Sporothrix": [
+   "Syndicate: NecraLoid, 8,000 standing",
+   "Cambion Drift: Level 50 - 60 Arcana Isolation Vault, Rotation A, Stage 1 (12.5%)",
+   "Cambion Drift: Level 50 - 60 Arcana Isolation Vault, Rotation B, Stage 1 (12.5%)",
+   "Cambion Drift: Level 50 - 60 Arcana Isolation Vault, Rotation C, Stage 1 (12.5%)",
+   "Cambion Drift: Level 50 - 60 Arcana Isolation Vault, Rotation A, Stage 2, Stage 3 of 4, and Stage 3 of 5 (7.81%)"
+  ],
+  "Stahlta": [
+   "Enemy Drop: Jackal (50%)"
+  ],
+  "Steflos": [
+   "Mission Reward: Mars, Tyana Pass, Rotation A (10%)"
+  ],
+  "Stropha": [
+   "Enemy Drop: Jackal (50%)"
+  ],
+  "Stubba": [
+   "Enemy Drop: Ghoul Rictus Alpha (100%)",
+   "Cetus Bounty: Level 15 - 25 Ghoul Bounty, Rotation A, Stage 2, Stage 3 of 4, and Stage 3 of 5 (4.85%)",
+   "Cetus Bounty: Level 15 - 25 Ghoul Bounty, Rotation A, Final Stage (4.72%)",
+   "Cetus Bounty: Level 15 - 25 Ghoul Bounty, Rotation A, Stage 4 of 5 (3.57%)"
+  ],
+  "Stug": [
+   "Mission Reward: Duviri, Endless: Tier 6 (1.03%)"
+  ],
+  "Styanax": [
+   "Syndicate: Kahl's Garrison, 60 standing",
+   "Syndicate: Kahl's Garrison, 90 standing"
+  ],
+  "Sun & Moon": [
+   "Syndicate: Cephalon Simaris, 100,000 standing"
+  ],
+  "Suo Brace": [
+   "Syndicate: Vox Solaris, 3,000 standing"
+  ],
+  "Syam": [
+   "Syndicate: Cephalon Simaris, 100,000 standing"
+  ],
+  "Synoid Gammacor": [
+   "Syndicate: Cephalon Suda, 100,000 standing"
+  ],
+  "Synoid Heliocor": [
+   "Syndicate: Cephalon Suda, 125,000 standing"
+  ],
+  "Synoid Simulor": [
+   "Syndicate: Cephalon Suda, 125,000 standing"
+  ],
+  "Tak & Lug": [
+   "Enemy Drop: Ghoul Devourer (25%)",
+   "Enemy Drop: Ghoul Auger (25%)"
+  ],
+  "Tazicor": [
+   "Syndicate: Solaris United, 10,000 standing"
+  ],
+  "Telos Akbolto": [
+   "Syndicate: Arbiters of Hexis, 100,000 standing"
+  ],
+  "Telos Boltace": [
+   "Syndicate: Arbiters of Hexis, 125,000 standing"
+  ],
+  "Telos Boltor": [
+   "Syndicate: Arbiters of Hexis, 125,000 standing"
+  ],
+  "Temple": [
+   "Mission Reward: Höllvania, Solstice Square, Rotation C (4.23%)",
+   "Mission Reward: Höllvania, Solstice Square, Rotation B (1.98%)",
+   "Mission Reward: Höllvania, Solstice Square, Rotation A (0.97%)"
+  ],
+  "Titania": [
+   "Syndicate: Cephalon Simaris, 50,000 standing",
+   "Syndicate: Cephalon Simaris, 25,000 standing"
+  ],
+  "Tonkkatt": [
+   "Enemy Drop: Ghoul Expired (33.33%)",
+   "Enemy Drop: Ghoul Rictus (33.33%)"
+  ],
+  "Trinity": [
+   "Mission Reward: Pluto, Hades (38.72%)"
+  ],
+  "Trumna": [
+   "Syndicate: Entrati, 5,000 standing",
+   "Syndicate: Entrati, 2,500 standing"
+  ],
+  "Twin Gremlins": [
+   "Mission Reward: Ceres, Exta (16.67%)"
+  ],
+  "Twin Kohmak": [
+   "Enemy Drop: Kela De Thaym (100%)"
+  ],
+  "Uriel": [
+   "Mission Reward: The Descendia: Roathe (12.5%)"
+  ],
+  "Valkyr": [
+   "Mission Reward: Jupiter, Themisto (38.72%)"
+  ],
+  "Vaykor Hek": [
+   "Syndicate: Steel Meridian, 125,000 standing"
+  ],
+  "Vaykor Marelok": [
+   "Syndicate: Steel Meridian, 100,000 standing"
+  ],
+  "Vaykor Sydon": [
+   "Syndicate: Steel Meridian, 125,000 standing"
+  ],
+  "Vectis": [
+   "Mission Reward: Duviri, Endless: Tier 6 (1.03%)"
+  ],
+  "Verdilac": [
+   "Cetus Bounty: Level 50 - 70 Cetus Bounty, Rotation A, Final Stage (7.5%)",
+   "Orb Vallis Bounty: Level 50 - 70 Orb Vallis Bounty, Rotation A, Final Stage (7.5%)",
+   "Cetus Bounty: Level 50 - 70 Cetus Bounty, Rotation A, Stage 4 of 5 (5.45%)",
+   "Orb Vallis Bounty: Level 50 - 70 Orb Vallis Bounty, Rotation A, Stage 4 of 5 (5.45%)"
+  ],
+  "Veritux": [
+   "Syndicate: Cephalon Simaris, 100,000 standing"
+  ],
+  "Vesper 77": [
+   "Mission Reward: Höllvania, Hell-Scrub: Scaldra, Rotation C (5.41%)",
+   "Mission Reward: Höllvania, Hell-Scrub: Techrot, Rotation C (5.41%)",
+   "The Hex: Level 85 - 90 WF1999 Bounty, Rotation C, Final stage (3.7%)",
+   "Mission Reward: Höllvania, Hell-Scrub: Scaldra, Rotation B (2.18%)",
+   "Mission Reward: Höllvania, Hell-Scrub: Techrot, Rotation B (2.18%)"
+  ],
+  "Vinquibus": [
+   "Mission Reward: The Descendia: Roathe (12.5%)"
+  ],
+  "Vitrica": [
+   "Syndicate: Cephalon Simaris, 100,000 standing"
+  ],
+  "Voidrig": [
+   "Syndicate: NecraLoid, 2,000 standing",
+   "Syndicate: NecraLoid, 5,000 standing"
+  ],
+  "Volt": [
+   "Syndicate: Conclave, 60,000 standing"
+  ],
+  "Voruna": [
+   "Mission Reward: Lua, Circulus, Rotation C (11.54%)",
+   "Mission Reward: Lua, Yuvarium, Rotation C (6.12%)"
+  ],
+  "Vulcax": [
+   "Syndicate: Solaris United, 10,000 standing"
+  ],
+  "War": [
+   "Enemy Drop: Shadow Stalker (11.73%)",
+   "Enemy Drop: Protector Stalker (11.73%)"
+  ],
+  "Wisp": [
+   "Mission Reward: Jupiter, The Ropalolyst (Extra) (25.81%)"
+  ],
+  "Wolf Sledge": [
+   "Enemy Drop: Wolf Of Saturn Six (25%)"
+  ],
+  "Wrath": [
+   "Mission Reward: Uranus, Scoria's Angel (14.29%)"
+  ],
+  "Xaku": [
+   "Syndicate: Cephalon Simaris, 50,000 standing",
+   "Cambion Drift: Level 40 - 60 Cambion Drift Bounty, Rotation A, Final Stage (13.04%)",
+   "Cambion Drift: Level 100 - 100 Cambion Drift Bounty, Rotation A, Final Stage (13.04%)",
+   "Cambion Drift: Level 15 - 25 Cambion Drift Bounty, Rotation A, Final Stage (12%)",
+   "Cambion Drift: Level 15 - 25 Cambion Drift Bounty, Rotation B, Final Stage (12%)"
+  ],
+  "Xoris": [
+   "Syndicate: Cephalon Simaris, 100,000 standing"
+  ],
+  "Yareli": [
+   "Syndicate: Cephalon Simaris, 50,000 standing"
+  ],
+  "Zenistar": [
+   "Syndicate: Cephalon Simaris, 100,000 standing"
+  ],
+  "Zenith": [
+   "Syndicate: Cephalon Simaris, 100,000 standing"
+  ],
+  "Zymos": [
+   "Syndicate: Entrati, 2,000 standing",
+   "Syndicate: Entrati, 1,000 standing"
+  ]
+ }
+}

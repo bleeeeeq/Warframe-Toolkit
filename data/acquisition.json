@@ -1,0 +1,95 @@
+{
+  "_help": "Como cada item e obtido. Prioridade: items (nome exato) > rules (prefixo do nome) > Prime (padrao 'Relic Drop') > campo src do items.json. Formato de cada linha: 'Categoria: detalhe' ou so 'Categoria'. Categorias sugeridas: Relic Drop, Market, Dojo, Quest, Enemy Drop, Vendor, Syndicate, Daily Tribute, Kuva Lich, Sister of Parvos, Event, Mission Reward, Other.",
+  "rules": [
+    {
+      "prefix": "Kuva ",
+      "src": [
+        "Kuva Lich: random weapon when you vanquish or convert a Kuva Lich"
+      ]
+    },
+    {
+      "prefix": "Tenet ",
+      "src": [
+        "Sister of Parvos: random weapon when you vanquish or convert a Sister"
+      ]
+    },
+    {
+      "prefix": "Coda ",
+      "src": [
+        "Vendor: Eleanor Nightingale (Höllvania Central Mall), 10 Live Heartcells; stock rotates every 4 days",
+        "Enemy Drop: Technocyte Coda drops Live Heartcells"
+      ]
+    },
+    {
+      "prefix": "Prisma ",
+      "src": [
+        "Vendor: Varzia (Prime Resurgence), Aya, when in rotation"
+      ],
+      "fallback": true
+    },
+    {
+      "prefix": "Vaykor ",
+      "src": [
+        "Syndicate: Steel Meridian"
+      ],
+      "fallback": true
+    },
+    {
+      "prefix": "Synoid ",
+      "src": [
+        "Syndicate: Cephalon Suda"
+      ],
+      "fallback": true
+    },
+    {
+      "prefix": "Telos ",
+      "src": [
+        "Syndicate: Arbiters of Hexis"
+      ],
+      "fallback": true
+    },
+    {
+      "prefix": "Sancti ",
+      "src": [
+        "Syndicate: New Loka"
+      ],
+      "fallback": true
+    },
+    {
+      "prefix": "Rakta ",
+      "src": [
+        "Syndicate: Red Veil"
+      ],
+      "fallback": true
+    },
+    {
+      "prefix": "Secura ",
+      "src": [
+        "Syndicate: The Perrin Sequence"
+      ],
+      "fallback": true
+    },
+    {
+      "prefix": "Mk1-",
+      "src": [
+        "Market: Blueprint, Credits"
+      ],
+      "fallback": true
+    }
+  ],
+  "items": {
+    "Stalker's War": [
+      "Enemy Drop: Stalker (example, verify)"
+    ],
+    "Excalibur Umbra": [
+      "Quest: The Sacrifice"
+    ],
+    "Fluctus": [
+      "Dojo: Tenno Lab research (blueprint)",
+      "Syndicate: Cephalon Suda (barrel), Steel Meridian (receiver), Red Veil (limbs), 20,000 standing each"
+    ],
+    "Mausolon": [
+      "Vendor: Entrati, blueprint for 2,000 standing (verify)"
+    ]
+  }
+}
