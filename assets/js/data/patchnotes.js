@@ -3,6 +3,17 @@
 // type: 'new' | 'improved' | 'fixed'. The first entry's `version` is shown in the footer.
 export const PATCHNOTES = [
   {
+    version: '1.1.0',
+    date: '2026-12-12',
+    title: 'Riven grading, Icebind and Kuva list',
+    changes: [
+      { type: 'new', text: 'Riven Appraiser: a new entry in the hub that links to the external Riven Appraiser community site, which rates rivens per weapon.' },
+      { type: 'new', text: 'Weekly Tracker: Icebind with a counter for the 3 weekly Cryobells.' },
+      { type: 'new', text: 'Weekly Tracker: new "Weekly Kuva" list (Teshin, Yonta, Iron Wake, Flare, Acrithis, Nightcap and Zorba).' },
+      { type: 'fixed', text: 'Weekly Tracker rows with counters now line up with the checkbox rows.' },
+    ],
+  },
+  {
     version: '1.0.0',
     date: '2026-12-11',
     title: 'First public release',
