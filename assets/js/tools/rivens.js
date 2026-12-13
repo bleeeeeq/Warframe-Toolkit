@@ -104,7 +104,6 @@ export const rivens = {
       const L = LAYOUTS[s.layout];
       const saveState = () => { store.save(); draw(); };
       const bowOpt = (type) => ({ bow: Boolean(s.bow) && type === 'rifle' });
-
       const nameInput = el('input', { type: 'search', list: 'wf-weapons', value: nameText, placeholder: t('riven.weapon_ph'), autocomplete: 'off', 'aria-label': t('riven.weapon_label') });
       nameInput.addEventListener('input', () => {
         nameText = nameInput.value;
