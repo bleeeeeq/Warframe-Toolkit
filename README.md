@@ -4,7 +4,7 @@ A free, account-free set of Warframe tools that runs entirely in your browser. P
 
 > Fan project, not affiliated with Digital Extremes. See the in-site **AI Disclaimer**: this site was built with the assistance of AI.
 
-**Live site:** `https://bleeeeeq.github.io/Warframe-Toolkit/` 
+**Live site:** https://bleeeeeq.github.io/Warframe-Toolkit/
 
 ## Tools
 
@@ -14,6 +14,7 @@ A free, account-free set of Warframe tools that runs entirely in your browser. P
 | `#/steelpath` | **Steel Path Honors**: this week's Teshin item (8-week rotation), mark as bought, upcoming weeks. |
 | `#/circuit` | **Circuit Calendar**: Normal and Steel Path, current week, upcoming rotations, reward search and wishlist. |
 | `#/rivens` | **Riven stat ranges**: min/max roll of every stat by weapon type and layout, stat icons, spliced stat combos, base value tables and a "How do Rivens work?" guide. |
+| `#/appraiser` | **Riven Appraiser**: only a page that links to the external community site [Riven Appraiser](https://morrowshore.com/tool/riven/). No grading happens on this site. |
 | `#/inventory` | **Inventory**: status per item, part counters and where to get each item. |
 | `#/changelog` | **Patch notes** for the site. |
 
@@ -63,7 +64,7 @@ scripts/                        catalog and acquisition builders (Python, standa
 - **A tool:** create `tools/new.js` exporting `{ id, icon, render(root, ctx) }`, add it to `TOOLS` in `main.js` and add `tool.new.title` / `tool.new.desc` to `en.js`.
 - **A weekly task:** add `{ id }` to `data/weekly.js` and `weekly.task.<id>.name` / `.desc` to `en.js`.
 - **A patch note:** add a block at the top of `assets/js/data/patchnotes.js`.
-- **Footer links:** set your feedback and Twitch URLs in `assets/js/data/links.js`.
+- **Footer links:** the feedback and Twitch URLs live in `assets/js/data/links.js`.
 
 ## Data worth double-checking
 
@@ -75,3 +76,8 @@ scripts/                        catalog and acquisition builders (Python, standa
 ## Backup codes
 
 Exported codes start with `WFI1`, are compressed and carry an integrity check (CRC32). Language, timezone and hidden cards stay on the device and are not part of the code.
+
+## Credits and external links
+
+- Item data: [WFCD warframe-items](https://github.com/WFCD/warframe-items) and public Warframe drop data.
+- The Riven Appraiser page links to the community tool [Riven Appraiser](https://morrowshore.com/tool/riven/) for per-weapon riven ratings. It is a separate site, not part of and not affiliated with this project.
