@@ -81,6 +81,7 @@ export const weekly = {
           el('div', { class: 'task-title' },
             el('strong', {}, task.name),
             task.pulses ? el('span', { class: 'badge' }, task.counter ? t('weekly.pulse_per_run', { n: task.pulses }) : t('weekly.pulses', { n: task.pulses })) : null,
+            task.badge ? el('span', { class: 'badge' }, t(`weekly.badge.${task.badge}`)) : null,
             task.tool ? el('a', { class: 'badge link', href: `#/${task.tool}` }, t('weekly.open_tool')) : null),
           task.desc ? el('p', { class: 'muted' }, task.desc) : null,
         ];

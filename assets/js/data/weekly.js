@@ -9,6 +9,7 @@ export const WEEKLY_GROUPS = [
     { id: 'eta', pulses: 2 },
     { id: 'eda', pulses: 2 },
     { id: 'netracells', pulses: 1, counter: 5 },
+    { id: 'icebind', counter: 3, badge: 'cryobells' },
     { id: 'ta' },
     { id: 'da' },
     { id: 'archon_hunt' },
@@ -20,6 +21,15 @@ export const WEEKLY_GROUPS = [
     { id: 'circuit_n', tool: 'circuit' },
     { id: 'circuit_sp', tool: 'circuit' },
     { id: 'honors', tool: 'steelpath' },
+  ] },
+  { id: 'kuva', tasks: [
+    { id: 'kuva_teshin', counter: 25 },
+    { id: 'kuva_yonta' },
+    { id: 'kuva_ironwake' },
+    { id: 'kuva_flare', counter: 3 },
+    { id: 'kuva_acrithis', counter: 3 },
+    { id: 'kuva_nightcap', counter: 3 },
+    { id: 'kuva_zorba', counter: 7 },
   ] },
   { id: 'other', tasks: [
     { id: 'kahl' },
