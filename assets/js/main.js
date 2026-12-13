@@ -9,11 +9,12 @@ import { steelpath } from './tools/steelpath.js';
 import { circuit } from './tools/circuit.js';
 import { rivens } from './tools/rivens.js';
 import { inventory } from './tools/inventory.js';
+import { appraiser } from './tools/appraiser.js';
 import { changelog } from './tools/changelog.js';
 import { PATCHNOTES } from './data/patchnotes.js';
 import { LINKS } from './data/links.js';
 
-const TOOLS = [weekly, steelpath, circuit, rivens, inventory];
+const TOOLS = [weekly, steelpath, circuit, rivens, appraiser, inventory];
 const BY_ID = Object.fromEntries([...TOOLS, changelog].map((x) => [x.id, x]));
 const app = $('app');
 let cleanup = () => {};
